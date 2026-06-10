@@ -1,0 +1,5 @@
+# never publish signing keys or the original copyrighted APK
+*.jks
+*.keystore
+via-original.apk
+via-release.apk
